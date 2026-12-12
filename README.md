@@ -25,20 +25,20 @@ All data is read live from Google Earth Engine; nothing needs to be downloaded.
 ## Results
 
 ### Monthly NDVI
-![Monthly cropland NDVI](figures/monthly_ndvi.png)
+![Monthly cropland NDVI](monthly_ndvi.png)
 
 - Each year shows two peaks: one around March–April (Boro) and one around October (Aman).
 - Khulna's cropland NDVI is lower than Barishal's and Jashore's in most months.
 - Gaps in June–August come from monsoon cloud cover.
 
 ### Boro and Aman peak NDVI
-![Boro and Aman peak NDVI by year](figures/boro_aman_peak_ndvi.png)
+![Boro and Aman peak NDVI by year](boro_aman_peak_ndvi.png)
 
 - **Boro:** Jashore is highest and Khulna lowest in every year. All three districts are higher in 2025 than in 2019.
 - **Aman:** Peak NDVI is generally higher than Boro and varies more from year to year. Barishal was higher than Jashore in 2023 and 2024. Khulna's 2025 Aman NDVI rose to about the same level as Barishal's.
 
 ### Aman 2025 NDVI map
-![Aman 2025 NDVI map](figures/aman_2025_ndvi_map.png)
+![Aman 2025 NDVI map](aman_2025_ndvi_map.png)
 
 Jashore's cropland is mostly dark green (high NDVI). Low-NDVI patches appear in southern Khulna and parts of Barishal. White areas in southern Khulna are the Sundarbans forest and rivers, removed by the cropland mask.
 
